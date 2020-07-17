@@ -160,10 +160,28 @@ Usage:
 Console.Clear()
 ```
 
-# READ THIS!
-I am right now working on adding the rest at this page 👍
- 
-Methods to come:
- - SetTitle()
- - SetConsoleColor()
- - ResetConsoleColor()
+### SetTitle()
+Change the Title of the console
+
+Params:
+ - title: String
+
+Usage:
+```ruby
+Console.Title("Template")
+```
+
+### SetConsoleColor()
+Change the Background and Foreground Color. [For Color info go into the terminal and type color \]
+
+Params:
+ - value
+
+Usage:
+```ruby
+Console.SetConsoleColor("fc")
+```
+
+### ResetConsoleColor()
+Resets the Console Colors
+
