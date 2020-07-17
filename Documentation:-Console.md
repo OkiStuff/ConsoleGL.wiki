@@ -150,11 +150,20 @@ while True do
 end
 ```
 
+### Clear()
+Clear the screen
+
+Params: NONE
+
+Usage:
+```ruby
+Console.Clear()
+```
+
 # READ THIS!
 I am right now working on adding the rest at this page 👍
  
 Methods to come:
- - Clear()
  - SetTitle()
  - SetConsoleColor()
  - ResetConsoleColor()
