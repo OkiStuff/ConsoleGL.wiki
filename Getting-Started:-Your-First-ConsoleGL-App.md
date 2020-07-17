@@ -177,3 +177,4 @@ end
 Now Try Running it!
 
 ![Colorful Squares Demo](https://media.discordapp.net/attachments/733275632926195772/733657651115720764/Screenshot_93.png?width=1289&height=684)
+Credit: [Dudeguy1](https://twitter.com/Dudeguy110) for testing it on his computer and giving this screenshot. Please go follow him on twitter.
