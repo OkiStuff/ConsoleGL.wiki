@@ -136,8 +136,6 @@ while true do
 
     Console.Draw(Console.BigSquareMiddle(currentColor))
 
-    counter += 1
-
     if counter > 4
         counter = 0
         Console.NewLine
@@ -164,8 +162,6 @@ while true do
     end
 
     Console.Draw(Console.BigSquareMiddle(currentColor))
-
-    counter += 1
 
     if counter > 4
         counter = 0
