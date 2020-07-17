@@ -117,9 +117,44 @@ Usage:
 Console.Draw(PixelMiddle(Color.BLUE))
 ```
 
+We are now done with the objects
 
+Time for some methods that help you render these
 
+### DrawWithNewLine()
+We already looked at Draw() but here is one that might help you guys out
 
+But this one always adds a new line at the end
+
+Params:
+ - object: What you want to get Drawn to the console
+
+Usage:
+```ruby
+Console.DrawWithNewLine(LongSquare(Color.GREEN))
+```
+
+### NewLine()
+Do you want to not have a newline always at the end. Newline() will help you with that. Place it wherever you want a new line and boom. a new line
+
+Params:
+ NONE
+
+Usage:
+```ruby
+while True do
+
+    Console.Draw(LongSquare(Color.GREEN))
+    Console.Draw(LongSquare(Color.GREEN))
+    Console.NewLine
+end
+```
 
 # READ THIS!
-I am right now working on adding the rest at this page 👍 
+I am right now working on adding the rest at this page 👍
+ 
+Methods to come:
+ - Clear()
+ - SetTitle()
+ - SetConsoleColor()
+ - ResetConsoleColor()
