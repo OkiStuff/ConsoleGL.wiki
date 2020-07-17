@@ -120,7 +120,7 @@ Amazing! But we aren't done yet. Lets add some finishing touches
 
 ## Finishing Touches
 We need to reset the color and create a new line every 4 times the loop gets executed
-```euby
+```ruby
 require 'ConsoleGL'
 
 counter = 0
