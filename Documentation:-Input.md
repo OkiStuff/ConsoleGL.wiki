@@ -10,9 +10,12 @@ the KeyPressed() Method returns a true or a false depending if the key pressed i
 ```ruby
 require 'ConsoleGL'
 
-if Input.KeyPressed("a")
-    puts "CORRECT KEY PRESSED"
-else
-    puts "INCORRECT KEY PRESSED"
+# loop
+while true do
+    if Input.KeyPressed("a")
+        puts "CORRECT KEY PRESSED"
+    else
+        puts "INCORRECT KEY PRESSED"
+    end
 end
 ```
