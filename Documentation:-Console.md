@@ -25,7 +25,7 @@ Params:
 
 Usage:
 ```ruby
-Console.addColor(33, "Hello") #Output: Hello in Yellow
+Console.Draw(Console.addColor(33, "Hello")) #Output: Hello in Yellow
 ```
 
 Up next is a bunch of the objects that you can render
