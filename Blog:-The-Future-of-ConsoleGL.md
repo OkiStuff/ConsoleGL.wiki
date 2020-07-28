@@ -1,6 +1,6 @@
 I am so sorry about the big gap between the last version of **ConsoleGL** and the new version. But I would like to announce that development has resumed for **ConsoleGL 2.0**
 
-## Will my old ConsoleGL app work with ConsoleGL 2.0?
+## Will my old ConsoleGL apps work with ConsoleGL 2.0?
 Yes, Maybe some changes will have to be made but it should work normally
 
 ## What took so long for this to start the development of ConsoleGL 2.0?
