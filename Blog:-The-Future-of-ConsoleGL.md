@@ -3,8 +3,8 @@ I am so sorry about the big gap between the last version of **ConsoleGL** and th
 ## Will my old ConsoleGL apps work with ConsoleGL 2.0?
 Yes, Maybe some changes will have to be made but it should work normally
 
-## What took so long for this to start the development of ConsoleGL 2.0?
-I recently got a new PC and it has been a bit difficult to move all my development tools other..
+## What took so long for you to start the development of ConsoleGL 2.0?
+I recently got a new PC and it has been a bit difficult to move all my development tools over..
 
 ## What will be new with ConsoleGL 2.0
 Here are all the new features of ConsoleGL 2.0
